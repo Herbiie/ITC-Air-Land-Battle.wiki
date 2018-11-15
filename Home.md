@@ -11,7 +11,7 @@ ITC Air Land Battle is made by Herbiie, so naturally it is most likely broken (o
 ## How do I get ITC Air Land Battle?
 This repository shows the coding behind ITC Air Land Battle, so that people can suggest improvements, see how it works and maybe use it as inspirations for their own projects.
 
-To simply receive the mission and play it, you can subscribe to it on Steam Workshop here [link pending]
+To simply receive the mission and play it, you can subscribe to it on Steam Workshop [here](https://forums.bohemia.net/forums/topic/220340-coop-itc-air-land-battles-dynamic-progressive-counter-insurgency-operations-dev/).
 
 ## Getting started
 So you've jumped into ITC Air Land Battle and you're in a military base. There are guards around, some flags and inside that building some very important looking chaps. You've got a task to fight the insurgency and an awful lot of red markers on your map - with precious few blue ones. What do you do?
