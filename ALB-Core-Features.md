@@ -48,7 +48,7 @@ Forward Operating Bases cost 500 deployment points and consist of a larger base 
 
 All bases have respawn points.
 
-## Planned features:
+### Planned features:
 FOB attacks will also be dependent on the security state in the closest town - the less secure the town the more attacks.
 
 FOBs & Area HQs will be able to assign you Operations (see below).
@@ -76,7 +76,7 @@ Completing missions will earn you 20 deployment points.
 
 Reactive missions occur randomly at or near FOBs, with a 25% chance of a mission every half an hour. There is currently only 1 reactive mission, which is a large insurgent attack on an FOB. Successfully completing a reactive mission is worth 40 deployment/town points.
 
-## Planned features
+### Planned features
 More missions & reactive missions! The goal is to have at least 20 missions, 5 reactive missions and 10 operations.
 
 Operations will be available at FOBs and will be larger missions worth 50 deployment points. These missions are designed to give you enough time to plan a mission fully with assets and support, and be challenging no matter what artillery or air assets you have. This means that there may be limitations on what you can use due to civilians or the nature of the target (e.g. rescuing several hostages, capturing high ranking insurgents or being unable to destroy certain areas of the objective such as medical vehicles or refugee camps). Missions are designed to be for smaller groups of players, while operations would be a community's main game for an evening.
