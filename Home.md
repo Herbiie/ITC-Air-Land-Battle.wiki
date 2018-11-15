@@ -13,3 +13,18 @@ This repository shows the coding behind ITC Air Land Battle, so that people can 
 
 To simply receive the mission and play it, you can subscribe to it on Steam Workshop here [link pending]
 
+## Getting started
+So you've jumped into ITC Air Land Battle and you're in a military base. There are guards around, some flags and inside that building some very important looking chaps. You've got a task to fight the insurgency and an awful lot of red markers on your map - with precious few blue ones. What do you do?
+
+To start off with you have 150 deployment points. The best way to start off is to buy a patrol base and a means of getting there.
+
+You start at the Theatre HQ. There is a building with some flags outside of it - this is the HQ building. Inside are the staff officers and theatre commander. Set up a patrol base through the theatre commander - he's the guy with all of the maps.
+
+Set up this patrol base wherever you want - but tactically it makes more sense to be near to the airfield for logistics.
+
+The further your patrol base is away, the further you will have to travel to get vehicles there. Also, if you are having to drive through hostile towns there's a good chance you'll get ambushed and lose your vehicle straight away. If you lose all your vehicles and don't have enough deployment points to get new ones - then I guess you'd better get used to walking.
+
+Then buy a means of getting to the patrol base - I recommend a Prowler, as that will leave you with 30 deployment points should you lose it and need to buy a new one.
+
+Drive to the patrol base and start missions - these are the quickest way to gain deployment points!
+
