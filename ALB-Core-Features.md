@@ -63,6 +63,7 @@ The arsenal crates at OPs, PBs and FOBs will not be infinite and will require re
 ## Missions
 There are currently 2 types of missions in ITC Air Land Battle:
 * Missions (Also known as Side Missions)
+* Operations
 * Reactive Missions
 
 Missions are available at PB or FOB commanders. They are selected randomly from the following:
@@ -71,14 +72,17 @@ Missions are available at PB or FOB commanders. They are selected randomly from 
 * Find and Destroy Vehicle
 * Set up Vehicle Check Point
 * Defend Helicopter Crashsite
+* Destroy roadblock
 
 Completing missions will earn you 20 deployment points.
+
+Operations are designed to be longer missions that will last a couple of hours. Each operation will be designated a random Operation Name. These should be the mainstay of community gameplay. At the moment there is only 1 operation - destroying a series of insurgent outposts. Operations are available at FOBs, and are worht 50 deployment/town points.
 
 Reactive missions occur randomly at or near FOBs, with a 25% chance of a mission every half an hour. There is currently only 1 reactive mission, which is a large insurgent attack on an FOB. Successfully completing a reactive mission is worth 40 deployment/town points.
 
 ### Planned features
 More missions & reactive missions! The goal is to have at least 20 missions, 5 reactive missions and 10 operations.
 
-Operations will be available at FOBs and will be larger missions worth 50 deployment points. These missions are designed to give you enough time to plan a mission fully with assets and support, and be challenging no matter what artillery or air assets you have. This means that there may be limitations on what you can use due to civilians or the nature of the target (e.g. rescuing several hostages, capturing high ranking insurgents or being unable to destroy certain areas of the objective such as medical vehicles or refugee camps). Missions are designed to be for smaller groups of players, while operations would be a community's main game for an evening.
+Operations will be designed to give you enough time to plan a mission fully with assets and support, and be challenging no matter what artillery or air assets you have. This means that there may be limitations on what you can use due to civilians or the nature of the target (e.g. rescuing several hostages, capturing high ranking insurgents or being unable to destroy certain areas of the objective such as medical vehicles or refugee camps).
 
 The varying types and random locations of missions and operations will hopefully keep them from becoming repetitive and boring, while the fluid nature of ALB should keep things interesting. You could have your whole community gathered round listening to a briefing when the mortar alarm goes off and you all have to scramble for cover while the barrage rains down about the base!
