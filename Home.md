@@ -13,6 +13,14 @@ This repository shows the coding behind ITC Air Land Battle, so that people can 
 
 To simply receive the mission and play it, you can subscribe to it on Steam Workshop [here](https://steamcommunity.com/sharedfiles/filedetails/?id=1565432227).
 
+To upload the mission to your server you will have to find where Steam Workshop saves your MP Missions. This is usually:
+\Steam\userdata\<yourID>\ugc\referenced
+
+But can also be:
+\Steam\userdata\<steamid>\107410\remote
+
+You could also do a search of your steam folder for "ALB" - as not much else uses this acronym.
+
 ## Getting started
 So you've jumped into ITC Air Land Battle and you're in a military base. There are guards around, some flags and inside that building some very important looking chaps. You've got a task to fight the insurgency and an awful lot of red markers on your map - with precious few blue ones. What do you do?
 
