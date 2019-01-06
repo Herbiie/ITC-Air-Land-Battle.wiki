@@ -7,11 +7,14 @@ ITC Air Land Battle's core features are:
 ## Securing of towns
 ITC Air Land Battle automatically finds map locations that are not military to set up as civilian towns. These towns are each assigned a number of points. How many points a town has defines it's current state.
 
-At the moment, towns only have 2 states - secure and insecure. A town is insecure if it has less than 100 points. A town becomes secure when it has more than 100 points.
+There are five states that a town can be in:
+1. Insurgents in full control [Red]. Insurgents will generate lots of patrols and aggressively attack patrol bases and FOBs nearby. There will be a limited civilian presence in the area. No host nation forces presence.
+2. Strong insurgent presence [Orange]. Insurgents will generate patrols and attack patrol bases and FOBs nearby. There will be some civilians present in the area. No host nation forces presence.
+3. Moderate insurgent presence [Yellow]. Insurgents will generate patrols and attack patrol bases and FOBs nearby. There will be some civilians present in the area. Host nation police will patrol the area.
+4. Low insurgent presence [Green]. Insurgents will generate some patrols and occasionally attack patrol bases and FOBs nearby. There will be civilians present in the area. Host nation police and military will patrol the area.
+5. Host nation in full control [Blue]. No insurgents will patrol or attack patrols bases or FOBs. There will be civilians present in the area. Host nation police and military will patrol the area, and there will be a host nation military fob in the area.
 
-When a town is insecure it generates random insurgent patrols and its marker will be red.
-
-When a town is secure, it stops generating patrols and its marker will be green.
+Civilian deaths will have an impact on the town's state, even when caused by insurgents. Civilian deaths caused by friendly forces will have 4x the impact of those caused by insurgents, however.
 
 Towns gain points if you successfully complete missions near them or kill insurgents near them, and lose points when players or friendly AI take casualties. Currently each of these events simply selects the closest town to alter the points of.
 
@@ -20,23 +23,15 @@ Several features are still planned for how towns work.
 
 Rather than simply selecting the closest town, deaths of players and insurgents will have to be within a certain distance of a town to effect it. Crashing a helicopter or jet into the sea should not effect your faction's standing within a certain town, although it will effect the political will to support the operation - presented here as deployment points.
 
-The currently two-state system of either insecure or secure will be replaced by a tiered 5 state system:
-1. Insurgents in full control. Insurgents will generate lots of patrols and aggressively attack patrol bases and FOBs nearby. There will be a limited civilian presence in the area. No host nation forces presence.
-2. Strong insurgent presence. Insurgents will generate patrols and attack patrol bases and FOBs nearby. There will be some civilians present in the area. No host nation forces presence.
-3. Moderate insurgent presence. Insurgents will generate patrols and attack patrol bases and FOBs nearby. There will be some civilians present in the area. Host nation police will patrol the area.
-4. Low insurgent presence. Insurgents will generate some patrols and occasionally attack patrol bases and FOBs nearby. There will be civilians present in the area. Host nation police and military will patrol the area.
-5. Host nation in full control. No insurgents will patrol or attack patrols bases or FOBs. There will be civilians present in the area. Host nation police and military will patrol the area, and there will be a host nation military fob in the area.
 
-Civilian deaths will have an impact on the town's state, even when caused by insurgents. Civilian deaths caused by friendly forces will have 4x the impact of those caused by insurgents, however.
 
 ## Deployment Points
 Deployment points are the system by which new assets or bases are generated. They represent the political will to deploy troops and equipment to the theatre.
 
-Deployment points are gained by completing missions and killing insurgents, and lost by players and friendly AI being killed. You can check how many deployment points your faction has at the theatre commander or any base commanders.
+Deployment points are gained by completing missions and killing insurgents, and lost by players and friendly AI being killed. You can check how many deployment points your faction has using the ALB Actions menu on ACE Self Interact.
 
 Deployment points can be spent at the theatre HQ on new assets or bases by talking to the various staff officers or theatre commander in the headquarters.
 
-### Planned features:
 Civilian deaths will also reduce deployment points when caused by friendly forces, however not to the same extent as they will impact towns - no one back home really cares about foreigners getting killed...
 
 ## Bases
