@@ -16,14 +16,14 @@ Currently Implemented Features are:
 * Arsenal crates at Theatre HQ and bases with faction-specific equipment
 * Secure-able towns that generate insurgent patrols if insecure [Density of patrols determined in parameters]
 * Dynamic Simulation to enhance mission performance [Distance determined in parameters]
-
-Planned features are:
+* Persistence!
+* Civilians
 * A tiered weapon system, where you can upgrade what weapons are available in the arsenal crates
 * Host Nation police and military to take over patroling in secured towns
+
+Planned features are:
 * Ability to close down patrol bases to recover some deployment points
-* Persistence!
 * Individual XP/Money that allows for more weapons or vehicles to be bought
-* Civilians
 * AI QRF System
 * FOB Attacks dependent on nearby security situation
 
