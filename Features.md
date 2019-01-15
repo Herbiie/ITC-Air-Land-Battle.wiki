@@ -20,11 +20,11 @@ Currently Implemented Features are:
 * Civilians
 * A tiered weapon system, where you can upgrade what weapons are available in the arsenal crates
 * Host Nation police and military to take over patroling in secured towns
+* Individual XP/Money that allows for more weapons or vehicles to be bought
+* FOB Attacks dependent on nearby security situation
 
 Planned features are:
 * Ability to close down patrol bases to recover some deployment points
-* Individual XP/Money that allows for more weapons or vehicles to be bought
 * AI QRF System
-* FOB Attacks dependent on nearby security situation
 
 Suggestions for further features are welcome but must be in keeping with the spirit of the mission.
