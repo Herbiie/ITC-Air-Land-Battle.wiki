@@ -7,12 +7,19 @@ Firstly, you need to unpack the .pbo. If you're not sure how to do this, downloa
 ![](https://i.imgur.com/y1Lihxa.png)
 
 Ok, so you will have to edit the following scripts to add a new faction:
+
 [preinit.sqf](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/Core/preinit.sqf)
+
 [Description.ext](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/description.ext)
+
 [loadouts.hpp](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/tb3/loadouts.hpp)
+
 [arsenal.sqf](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/Core/functions/Logistics/arsenal.sqf)
+
 [supplybox.sqf](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/Core/functions/Logistics/Supply/supplybox.sqf)
+
 [equipment.sqf](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/Core/functions/Logistics/equipment.sqf)
+
 
 This tutorial will go through the adding of a CSAT faction to ALB (this faction is already included).
 
