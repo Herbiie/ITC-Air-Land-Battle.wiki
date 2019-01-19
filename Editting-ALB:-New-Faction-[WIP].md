@@ -11,3 +11,5 @@ Ok, so you will have to edit the following scripts to add a new faction:
 [Description.ext](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/description.ext)
 [loadouts.hpp](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/tb3/loadouts.hpp)
 [arsenal.sqf](https://github.com/Herbiie/ITC-Air-Land-Battle/blob/master/Core/functions/Logistics/arsenal.sqf)
+
+Not finished yet...
