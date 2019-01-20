@@ -55,4 +55,38 @@ Add the new .hpp file to the loadouts.hpp file:
 
 ![](https://i.imgur.com/MgrJSFO.png)
 
-Still Not Finished...
+
+Next up is editting the arsenal selection by faction. The arsenal selection is split into sections. Firstly, there are the items that are always available. Copy and paste one of the other faction cases, and change it to be your faction's number, in this case 7, and add the equipment you want to be available for players at each tier. The default factions start with only rifles and light machineguns, then slowly progress:
+
+![](https://i.imgur.com/kGg2WFj.png)
+
+Do the same for each tier, slowly adding equipment:
+
+![](https://i.imgur.com/NXxjO3z.png)
+
+Now we need to do a similar thing for the supply box. Make sure that the tiers match those in the arsenal. The crate should be designed so that it is completely full at tier 3. Again, copy one of the other factions and change it to be your faction's number:
+
+![](https://i.imgur.com/XnBpGQX.png)
+
+Update the weapons and ammunition with those from your faction. This is what will be available at the supply crates at PBs and FOBs:
+
+![](https://i.imgur.com/1wAivuK.png)
+
+
+Finally, we need to add the vehicles that the new faction can purchase. This is done in equipment.sqf. As usual, copy and paste one of the other factions, but this time change the faction name rather than value:
+
+![](https://i.imgur.com/4O7qZpa.png)
+
+There are three seperate arrays, H_MT_vehicles, H_Air_vehicles and H_Arty_vehicles. MT Vehicles are bought from the MT officer, air vehicles from the air officers, and arty vehicles from the artillery officer.
+
+Each array is made up of smaller arrays with 2 arguments - the first being the classname of the vehicle, the second being the vehicle's price.
+
+So, for example, the vehicle "O_Quadbike_01_F", the OpFor Quadbike, costs 10 deployment points:
+
+![](https://i.imgur.com/sQPgsQ0.png)
+
+Update the arrays with the land, air and artillery vehicles you want:
+
+![](https://i.imgur.com/vqjTrxl.png)
+
+And you're done! Your new faction is ready to go!
