@@ -26,5 +26,6 @@ Currently Implemented Features are:
 Planned features are:
 * Ability to close down patrol bases to recover some deployment points
 * AI QRF System
+* Intelligence System with G2 Staff to check town status & intelligence that can be generated from civilians
 
 Suggestions for further features are welcome but must be in keeping with the spirit of the mission.
