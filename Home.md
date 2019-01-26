@@ -26,6 +26,8 @@ So you've jumped into ITC Air Land Battle and you're in a military base. There a
 
 To start off with you have 150 deployment points. The best way to start off is to buy a patrol base and a means of getting there.
 
+First of all, you need to become the mission commander. This is done via basic vote system - use ACE Self Interact, go to 'Request to Become Commander' and then when the vote starts - vote for yourself!
+
 You start at the Theatre HQ. There is a building with some flags outside of it - this is the HQ building. Inside are the staff officers and theatre commander. Set up a patrol base through the theatre commander - he's the guy with all of the maps.
 
 Set up this patrol base wherever you want - but tactically it makes more sense to be near to the airfield for logistics.
