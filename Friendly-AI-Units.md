@@ -6,8 +6,10 @@ No one in their right mind fights a counter insurgency campaign on their own - s
 ## Garrisons
 Every friendly base that you set up will have a garrison to provide security for you. At the moment these are simply placed using the ACE AI garrison function.
 
-### Planned features:
+
 AI Garrisons will change with unit faction when mod compatibility is introduced (e.g. RHS) or when CTRG become playable faction.
+
+### Planned features:
 
 AI Garrisons will be logically placed rather than auto-garrisoned.
 
@@ -23,4 +25,4 @@ When you are within 2km of a base you will have the option to call in an emergen
 Only one QRF per base can be called at a time.
 
 ## Contact Reports
-AI will send contact reports to command if they engage the enemy. This will take the form of a sideChat message, an audible notification and a map marker. The audible notification is a two-tone beep that sounds once per message. All of these options can be toggled in the mission parameters.
+AI will send contact reports to command if they engage the enemy. This will take the form of a sideChat message, an audible notification and a map marker. The audible notification is a two-tone beep that sounds once per message. All of these options can be toggled in the mission parameters, except for the audible notification that can be changed by players ingame.
