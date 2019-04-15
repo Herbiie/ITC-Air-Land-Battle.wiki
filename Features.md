@@ -22,9 +22,9 @@ Currently Implemented Features are:
 * Host Nation police and military to take over patroling in secured towns
 * Individual XP/Money that allows for more weapons or vehicles to be bought
 * FOB Attacks dependent on nearby security situation
+* Ability to close down patrol bases to recover some deployment points
 
 Planned features are:
-* Ability to close down patrol bases to recover some deployment points
 * AI QRF System
 * Intelligence System with G2 Staff to check town status & intelligence that can be generated from civilians
 
