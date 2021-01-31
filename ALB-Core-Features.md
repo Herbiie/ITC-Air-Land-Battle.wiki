@@ -19,8 +19,6 @@ Civilian deaths will have an impact on the town's state, even when caused by ins
 Towns gain points if you successfully complete missions near them or kill insurgents near them, and lose points when players or friendly AI take casualties. Currently each of these events simply selects the closest town to alter the points of.
 
 ### Planned features:
-Several features are still planned for how towns work.
-
 Rather than simply selecting the closest town, deaths of players and insurgents will have to be within a certain distance of a town to effect it. Crashing a helicopter or jet into the sea should not effect your faction's standing within a certain town, although it will effect the political will to support the operation - presented here as deployment points.
 
 
