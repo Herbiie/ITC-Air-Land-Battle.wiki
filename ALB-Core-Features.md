@@ -37,7 +37,7 @@ There are two types of bases that can be deployed via the theatre commander at H
 
 Patrol Bases cost 100 deployment points and consist of a small base with a supply crate and a base commander. The base commander can be used to request supplies from theatre HQ (if you have a supply helicopter), purchase items with allyness, fast travel back to the Theatre HQ, or request missions. The patrol base has a small garrison and a single patrol. If FOB attacks are enabled, the patrol base will come under sporadic mortar or small arms fire, with the less secure the closest town, the more likely there are to be attacks. If ITC Land is enabled, the PB will be equipped with a counter battery radar and warning siren.
 
-Forward Operating Bases cost 500 deployment points and consist of a larger base with a supply crate and a base commander.  The FOB can carry out all of the functions as a patrol base, although it has three patrols rather than one, and the base commander can also be used to assign operations.
+Forward Operating Bases cost 500 deployment points and consist of a larger base with a supply crate and a base commander.  The FOB can carry out all of the functions of a patrol base, although it has three patrols rather than one, and the base commander can also be used to assign operations.
 
 All bases have respawn points.
 
