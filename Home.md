@@ -11,15 +11,7 @@ ITC Air Land Battle is made by Herbiie, so naturally it is most likely broken (o
 ## How do I get ITC Air Land Battle?
 This repository shows the coding behind ITC Air Land Battle, so that people can suggest improvements, see how it works and maybe use it as inspirations for their own projects.
 
-To simply receive the mission and play it, you can subscribe to it on Steam Workshop [here](https://steamcommunity.com/sharedfiles/filedetails/?id=1565432227).
-
-To upload the mission to your server you will have to find where Steam Workshop saves your MP Missions. This is usually:
-\Steam\userdata\<yourID>\ugc\referenced
-
-But can also be:
-\Steam\userdata\<steamid>\107410\remote
-
-You could also do a search of your steam folder for "ITC" - but this will return quite a bit!
+ITC Air Land Battle is not yet available on Steam Workshop, however this WIP version can be downloaded through GitHub and packed into a .pbo to play.
 
 ## Getting started
 So you've jumped into ITC Air Land Battle and you're in a military base. There are guards around, some flags and inside that building some very important looking chaps. You've got a task to fight the insurgency and an awful lot of red markers on your map - with precious few blue ones. What do you do?
@@ -30,11 +22,11 @@ First of all, you need to become the mission commander. This is done via basic v
 
 You start at the Theatre HQ. There is a building with some flags outside of it - this is the HQ building. Inside are the staff officers and theatre commander. Set up a patrol base through the theatre commander - he's the guy with all of the maps.
 
-Set up this patrol base wherever you want - but tactically it makes more sense to be near to the airfield for logistics.
+Set up this patrol base wherever you want - but tactically it makes more sense to be near to the airfield for logistics. Alternatively, you could just buy a vehicle and drive into Gravia, find the village leader (he'll be stood by a flagpole somewhere near the town marker) and use ACE Interact to request missions form him.
 
-The further your patrol base is away, the further you will have to travel to get vehicles there. Also, if you are having to drive through hostile towns there's a good chance you'll get ambushed and lose your vehicle straight away. If you lose all your vehicles and don't have enough deployment points to get new ones - then I guess you'd better get used to walking.
+If you decide to set up a patrol base, a truck will spawn outside. This contains all of the supplies required for the patrol base. You need to drive this truck to the patrol base marker - this location will also be marked with blue smoke. This process needs to be done for all new bases.
 
-Then buy a means of getting to the patrol base - I recommend a Prowler, as that will leave you with 30 deployment points should you lose it and need to buy a new one.
+Once you're at the blue smoke, halt the vehicle on the smoke grenade. You'll be automatically ejected and the truck will disappear, replaced by a circle of construction safety barriers! Once you've moved outside of this circle, the patrol base (or PB) will be built. From here, you can request missions from the base commander, purchase items using allyness points (you start off with 15 - enough for a basic holo sight), you'd be able to use the supply helicopter feature if you had a supply helicopter, and you can fast travel back to theatre HQ. Be aware though - fast travel is only one way. You can fast travel back to the theatre HQ, but not back to the patrol base.
 
-Drive to the patrol base and start missions - these are the quickest way to gain deployment points!
+I'd recommend returning to the theatre HQ and getting some kind of vehicle, you can use all of your remaining deployment points on an M-ATC or similar, but these can be destroyed quite easily, so I'd recommend either a quad bike or an open topped vehicle. From here, complete missions! You can get missions from base commanders or you can go to towns and talk to village leaders.
 
