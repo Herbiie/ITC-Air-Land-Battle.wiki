@@ -9,10 +9,10 @@ Using this option will cause the village leader to tell you the direction of the
 
 ## Ask about intelligence (request mission)
 Village leaders will not always give you missions when you ask. You can only ask for missions once every 30 seconds. A secure area will not give missions at the village leader. The chances of receiving a mission are dependent on the security situation:
-Red - 20% Chance of mission
-Orange - 40% chance of mission
-Yellow - 60% chance of mission
-Green - 80% chance of mission
+*Red - 20% Chance of mission
+*Orange - 40% chance of mission
+*Yellow - 60% chance of mission
+*Green - 80% chance of mission
 
 The following missions are available from village leaders:
 * Clear outpost
@@ -24,8 +24,8 @@ The following missions are available from village leaders:
 
 ## Ask about Local Security
 If you ask about the local security situation, the village leader will tell you how secure the area is by percentage, with 100% being the area is secured and the marker blue.
-Red - 0 - 24%
-Orange - 25% - 49%
-Yellow - 50% - 74%
-Green - 75% - 99%
-Blue - 100%+
+*Red - 0 - 24%
+*Orange - 25% - 49%
+*Yellow - 50% - 74%
+*Green - 75% - 99%
+*Blue - 100%+
