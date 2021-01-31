@@ -8,7 +8,4 @@ This will launch a vote across the server - you need a simple majority to become
 ## What can the commander do?
 The commander is required to create new bases and request new equipment. This is all done at the various stations at the theatre HQ.
 
-The commander cna also save the mission and exit the mission - the mission should not be exited without using the Mission Save and Exit option.
-
-## Planned features
-AI squads and fireteams will be able to be requested and stationed in bases. They will cost deployment points but be persistent.
+The commander can also save the mission and exit the mission - the mission should not be exited without using the Mission Save and Exit option. If no commander is online, then the last player to save and exit will do a Mission Save and Exit.
