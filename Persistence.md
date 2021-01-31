@@ -1,4 +1,4 @@
-The latest version of Air Land Battle has persistence! This means that you can save the mission, close it, play other missions if you wish, then return to Air Land Battle and load your saved game.
+Air Land Battle has advanced BluFor persistence. All players loadouts and positions will persist, as will their allyness points. Blufor vehicles will have their positions and loadouts saved, their inventories will be saved, their fuel and any damage that they have taken. Supply boxes at bases will also be saved. The security situations at different towns will be saved, as will the number of deployment points available.
 
 ## How to use persistence?
 Using persistence is simple. For your first game, make sure that the parameter 'Load Previous Session' is set to 'No'. If you forget and there is no save game, then the mission will start afresh anyway.
